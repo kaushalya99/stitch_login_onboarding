@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login / Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#d048ef",
+            "background-light": "#f8f6f8",
+            "background-dark": "#1e1022",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark group/design-root overflow-x-hidden">
+<!-- HeaderImage modified to be a full-screen background -->
+<div class="absolute inset-0 z-0">
+<div class="h-full w-full bg-center bg-no-repeat bg-cover" data-alt="Vibrant concert with bright purple stage lights" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAJAQw9HsO1OKrRAEZnwHi9XmshPdS_pRE8MqBxnZeBCqalDONpOI0lh0eexzMXykv06H-Q2Q7gfchQ9km9xjidJ6RfwXDOzImuIfiXZ3tPFi0g54AyKbaC20jF7UO2p3pSSOVbEmNhScOm1O7ywDxJ5Rnnen1m-yDaS1wIoVvcS1bpfDLaaGhxB3nXdaIKYeQLPQD0QD9yFuOJ1k6oJFyvo0pyKzim-5acR2Z8GCfgDWEkCcQACyL1RweDHHrz8bT_6xn-feyCiTU");'></div>
+<div class="absolute inset-0 bg-background-dark/70 backdrop-blur-sm"></div>
+</div>
+<!-- Content Container -->
+<div class="relative z-10 flex flex-col h-screen p-4 pb-8 justify-end">
+<div class="flex-grow flex flex-col justify-center items-center">
+<!-- Logo -->
+<div class="flex items-center justify-center mb-4">
+<svg class="w-16 h-16 text-white" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<!-- HeadlineText -->
+<h1 class="text-white tracking-light text-[32px] font-bold leading-tight px-4 text-center pb-3 pt-2 font-display">Find your vibe in Sri Lanka</h1>
+</div>
+<!-- ButtonGroup -->
+<div class="flex justify-center w-full">
+<div class="flex w-full max-w-[480px] flex-col items-stretch gap-3">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] w-full font-display">
+<img alt="Google logo" class="w-5 h-5 mr-3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ9C1u3069n5IrB5x2LWFRgT_BAld3Fz1Sf62fbdupEI-pRcJGrQMCqH_uj1fymxCGvuqoRhb9DDgmGnqFegfBwJOrmZm6KpQ7jvKXczf6XKY1ATNuagZfp1Be84-ahn6asCRBTw8rIT94u-H4KlvzUF_Ql2VTCC_50q7iDWKHeQUPgzK5s3vMrikvv1e-GCZx0MTlH86yyNu6zfj0Kj8WXdnbvXyNoNFIr7qOFYh7ETuS2QDaU6kV5UPlGCpxGcj-iohlt6L7X_E"/>
+<span class="truncate">Continue with Google</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary/20 text-white text-base font-bold leading-normal tracking-[0.015em] w-full font-display">
+<span class="truncate">Login as Host</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

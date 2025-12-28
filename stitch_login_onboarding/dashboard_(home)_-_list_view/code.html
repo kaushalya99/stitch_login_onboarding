@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard (Home) - List View</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#d048ef",
+              "background-light": "#f8f6f8",
+              "background-dark": "#1e1022",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar / Location Picker -->
+<div class="flex items-center bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-xl">location_on</span>
+<span class="text-white font-medium text-sm">Colombo, LK</span>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-12 bg-transparent text-white min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">search</span>
+</button>
+</div>
+</div>
+<!-- Headline Text -->
+<h1 class="text-white tracking-tight text-[32px] font-bold leading-tight px-4 text-left pb-3 pt-4">Good Evening, Sandaru</h1>
+<!-- Happening Now Section -->
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Happening Now</h2>
+<div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch px-4 gap-4">
+<div class="flex h-full flex-1 flex-col gap-3 rounded-xl min-w-64 bg-white/5 p-3">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex flex-col" data-alt="Vibrant abstract lights at a music festival" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBd0mX658-tS5LO5PmAR9OzaiwyFydWrcBQQE8BTitvyf6JY_Rf_VoXm0-PAVJ0TPy-rbCn6e3nV6u4C88Jo3X21tKjYueNYhK17EcyqKuHwX3jWwT0oAxfQFeCpbHLBHtCXQns_iOTRzEJ2G0Y6PdtpYlsxiV8vnwmXI09uPJ2hbbvti8SoCtr8wbExHNNfOSjVbM7cshf3w9lvAs-zoB9589r2R4zz81wiBLgsoC9XMTTtySHb5-VosPFrrJImRRcF1Z9v8zBJ9c');"></div>
+<div>
+<p class="text-white text-base font-semibold leading-normal">Electric Bloom Festival</p>
+<p class="text-white/70 text-sm font-normal leading-normal">Ministry of Crab Grounds • 9 PM</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-3 rounded-xl min-w-64 bg-white/5 p-3">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex flex-col" data-alt="People enjoying a sunset party on a rooftop" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDaYi2lCesGRcX7FmxKqwg9jfx-NMflXn-Mc6xPnHl7CAgY3_3gTGbsW2LV3YGYOq7y7FpiOzexIVkBfzMGURv98p0NT5nmePXuwoHMXwKHUr-Hs0Z9NAE0aYCYAF4xuN_-bg8F-sYhW5VjI8Gd9ygRbiWNCI1da5EAiKfx36MotkdxF13NYe5dEaqtx9E6AqE5MUqnBRegpozIBtfNbqGQOYDk-wAoqO_g9TGuVoj4vSwkLwHgSMLq7cfdzE1ub8AZbm53Gv94YZI');"></div>
+<div>
+<p class="text-white text-base font-semibold leading-normal">Sunset Rooftop Party</p>
+<p class="text-white/70 text-sm font-normal leading-normal">SkyLounge • 7 PM</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-3 rounded-xl min-w-64 bg-white/5 p-3">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex flex-col" data-alt="Neon lights and crowd at a nightclub" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBR_0VX9W9T73uOdnDSYLV9Ubsx-IXFo0brsfN_4T5uONl6vipTCQQyNkcLDJF4H7NNTCv6CR_0llM7h15I1wRqya61ch8KHRwAp_RCGMLrGBYjt-Y9Q2mGuWO2kheBLDyeJrzvOWxQ1sHirswii7hrSLDR9O8LM4CO-k60a_ORZIu11EN1ItKDAJKlkKBKUrjHLXI_rFYx4FEoL8DUpHw8KF_Pd0RtUzyH2pKnx2Xyc55tMQmCq1LGPxUTvvaoyLJMfV78P-AbEbw');"></div>
+<div>
+<p class="text-white text-base font-semibold leading-normal">Neon Groove Night</p>
+<p class="text-white/70 text-sm font-normal leading-normal">Clique Club • 10 PM</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Categories Section -->
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-8">Categories</h2>
+<div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-center px-4 gap-2">
+<button class="flex items-center justify-center rounded-full text-sm font-medium px-4 py-2 bg-primary text-white">All</button>
+<button class="flex items-center justify-center rounded-full text-sm font-medium px-4 py-2 bg-white/10 text-white/90">EDM</button>
+<button class="flex items-center justify-center rounded-full text-sm font-medium px-4 py-2 bg-white/10 text-white/90">Live Music</button>
+<button class="flex items-center justify-center rounded-full text-sm font-medium px-4 py-2 bg-white/10 text-white/90">Rooftop</button>
+<button class="flex items-center justify-center rounded-full text-sm font-medium px-4 py-2 bg-white/10 text-white/90">Happy Hour</button>
+<button class="flex items-center justify-center rounded-full text-sm font-medium px-4 py-2 bg-white/10 text-white/90">Clubbing</button>
+</div>
+</div>
+<!-- Trending This Week Section -->
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-8">Trending This Week</h2>
+<div class="flex flex-col gap-4 px-4 pb-8">
+<div class="flex items-center gap-4 rounded-lg bg-transparent p-0">
+<img class="size-16 shrink-0 rounded-lg object-cover" data-alt="DJ performing on stage with laser lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj1TxelyTqqLSqAGkh-GiAH75tq9Qq9zadk4PMe_jnvm-r8KWK7_UBdBg53i6XecEm9ic69cLZtKjlRSrDadFjsK76ptL5egAJsqP0hGkIkORgLs5Lte_H9vk1Amq0vaiRclOUO7rt-HAJQ1Z_4NaDLYiHu0Q7KmTH4_I5KAMy9Obda5drVjBKLhWNJh3edHTWG2xhO1qEZgnb26TbOfV8m8ZxFZ95gXkg_wbVvuDyHumv8xcF54Btlf3qhyf17Yu-qDnVLcvHPDs"/>
+<div class="flex-grow">
+<p class="text-white text-base font-medium leading-normal">Afterhours Techno Rave</p>
+<p class="text-white/70 text-sm font-normal leading-normal">Fri, 28 June • The Warehouse</p>
+</div>
+<button class="flex items-center justify-center text-white/70">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-transparent p-0">
+<img class="size-16 shrink-0 rounded-lg object-cover" data-alt="Musician playing guitar at a live music event" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjeHVEZjzLJNz7dh187BRu882h-HlCWg-WxeSAP9uGwP82_vBV8Ol4a5iPCjtwkVfTDekwzKrBZS2aANuwQQ--tZygG4YGYBMzmNkPtDEOaYe_g7bXvd2MR7ZDOC56GtVtZrWrJqZmI76vNToojIXpZXwxl-bfqyB_mRs16HCzTbUyAHqpY_Q4h-j-XnvDuPJYLuU_6LW5urC4fIv4YMH-VZ-779ByqY9ofyt1edelpFUL-0DhQOIAzElCm_93O5EyA1tiLFZfbO4"/>
+<div class="flex-grow">
+<p class="text-white text-base font-medium leading-normal">Acoustic Sessions</p>
+<p class="text-white/70 text-sm font-normal leading-normal">Sat, 29 June • Coffee &amp; Strings</p>
+</div>
+<button class="flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-transparent p-0">
+<img class="size-16 shrink-0 rounded-lg object-cover" data-alt="People chatting and laughing at a bar happy hour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCD2KwGqSslbn_u-gWuAMxWpgOJTUoVV9PzOd3FamJDt3l-6VII4ogAmlnzptHl2II4OB4Ri3jXAu0Zi1rkkp5j-gYNf6e2ssWziOHX0XqKZkeluFZdnm4Ax8T0ylDa98t9J5WUx8LW7a4ZU9Kj8dfibHOkHtTtpvPQfs6mY9P4v5NkQKwEl7QRSbRSJT54ZcENPIO43_ODpG2sTrPaiiPHjhDXPLNT5CqRmRyHt1wz5lnma3UzwsmA6ybOebKHdKZCBUVo9zjCirM"/>
+<div class="flex-grow">
+<p class="text-white text-base font-medium leading-normal">Cocktail Hour Specials</p>
+<p class="text-white/70 text-sm font-normal leading-normal">Sun, 30 June • The Alchemist</p>
+</div>
+<button class="flex items-center justify-center text-white/70">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-transparent p-0">
+<img class="size-16 shrink-0 rounded-lg object-cover" data-alt="Beach party at night with bonfire and lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhB8fLFroTXNweGbe5qYuscR-3H39f74lOFE0SEsqT8lRWH1ZTPpdyCgNoOAY0YBxUX0MbWU_LlKmWnqMYdh0DL-ll1xGpHIMn1Xl21-ncDgzsKitEOTsd__2PYshkmYkisR322M2I7J5LOsGzg6LuaQ2_-pCf486yAH5WEMjcqzqcZJvR_clWnDIy2aVH_YU5GzUxqtB-dpGgE7pXLnip0GaEgA8bvyo8PNjt2zp4TbDOgkZHLU5vpq3nJVHrxyLq_8oyN040jv8"/>
+<div class="flex-grow">
+<p class="text-white text-base font-medium leading-normal">Full Moon Beach Party</p>
+<p class="text-white/70 text-sm font-normal leading-normal">Mon, 1 July • Mount Lavinia Beach</p>
+</div>
+<button class="flex items-center justify-center text-white/70">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

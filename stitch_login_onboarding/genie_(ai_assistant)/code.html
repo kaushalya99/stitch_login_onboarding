@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Genie (AI Assistant)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#d048ef",
+              "background-light": "#f8f6f8",
+              "background-dark": "#121212",
+              "surface-dark": "#1e1e1e",
+              "surface-light": "#ffffff",
+              "surface-muted-dark": "#2a2a2a",
+              "surface-muted-light": "#f0f0f0",
+              "text-light": "#1f2937",
+              "text-dark": "#f3f4f6",
+              "text-muted-light": "#6b7280",
+              "text-muted-dark": "#9ca3af"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.5rem", 
+              "lg": "0.75rem", 
+              "xl": "1rem", 
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="flex shrink-0 items-center justify-between p-4 bg-surface-light dark:bg-surface-dark border-b border-white/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">spark</span>
+<div>
+<h1 class="text-lg font-bold text-text-light dark:text-text-dark">Party Genie</h1>
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">Powered by Gemini</p>
+</div>
+</div>
+</header>
+<!-- Chat History -->
+<main class="flex-1 overflow-y-auto p-4 space-y-6">
+<!-- AI Welcome Message -->
+<div class="flex items-end gap-3">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-muted-light dark:bg-surface-muted-dark">
+<span class="material-symbols-outlined text-primary text-2xl">spark</span>
+</div>
+<div class="flex flex-1 flex-col gap-2 items-start">
+<p class="text-base font-normal leading-normal flex max-w-[85%] rounded-lg rounded-bl-none px-4 py-3 bg-surface-light dark:bg-surface-dark text-text-light dark:text-text-dark border border-primary/30">
+                        Hello! I'm your Party Genie. How can I light up your night in Sri Lanka?
+                    </p>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex items-end gap-3 justify-end">
+<div class="flex flex-1 flex-col gap-1 items-end">
+<p class="text-base font-normal leading-normal flex max-w-[85%] rounded-lg rounded-br-none px-4 py-3 bg-primary text-white">
+                        Find parties tonight
+                    </p>
+</div>
+</div>
+<!-- AI Typing Indicator -->
+<div class="flex items-end gap-3">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-muted-light dark:bg-surface-muted-dark">
+<span class="material-symbols-outlined text-primary text-2xl">spark</span>
+</div>
+<div class="flex items-center justify-center gap-1.5 max-w-[85%] rounded-lg rounded-bl-none px-4 py-4 bg-surface-light dark:bg-surface-dark border border-primary/30">
+<div class="size-2 animate-[pulse_1s_ease-in-out_infinite] rounded-full bg-text-muted-light dark:bg-text-muted-dark"></div>
+<div class="size-2 animate-[pulse_1s_ease-in-out_0.2s_infinite] rounded-full bg-text-muted-light dark:bg-text-muted-dark"></div>
+<div class="size-2 animate-[pulse_1s_ease-in-out_0.4s_infinite] rounded-full bg-text-muted-light dark:bg-text-muted-dark"></div>
+</div>
+</div>
+<!-- AI Response with Rich Media Card -->
+<div class="flex items-end gap-3">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-muted-light dark:bg-surface-muted-dark self-start">
+<span class="material-symbols-outlined text-primary text-2xl">spark</span>
+</div>
+<div class="flex flex-1 flex-col gap-2 items-start max-w-[85%]">
+<p class="text-base font-normal leading-normal flex rounded-lg rounded-bl-none px-4 py-3 bg-surface-light dark:bg-surface-dark text-text-light dark:text-text-dark border border-primary/30">
+                        I found a few electrifying events for you tonight! Here's one I think you'll love:
+                    </p>
+<div class="w-full max-w-sm rounded-lg overflow-hidden bg-surface-muted-light dark:bg-surface-muted-dark border border-white/10">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Vibrant abstract neon lights at a music festival" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTT02ZwZWCP5SoDCo_XHsw6Qb8fV9apjgRtiLIPW5bGe_VdZ4UnUpspjGFm1IOAz4N-MWcP-fD4kVCal0jN6X1fURja6zDzLfWma7tixPHtRWBF1bKvleUU_cnmzCuxbqStT5AM7fehfFpyb_fPq02sKfjO7hpzwqqCVdPplO58lx9_bh9VYK5rQkbzQPkUgrbPjtQb84G7rbgskzzRW-bnXGF7W10N0JWi2rHeOYBALzA2SEiGxXtrvwB1xfhBkx9atbNGwWpKl8");'></div>
+<div class="flex flex-col gap-3 p-4">
+<p class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Electric Eel Festival</p>
+<div class="flex flex-col gap-1">
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm">Sat, Dec 21 • Sunset Beach</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm">Colombo, Sri Lanka</p>
+</div>
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-medium leading-normal mt-1">
+<span class="truncate">View Details</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Suggestion Chips & Input Bar -->
+<footer class="flex flex-col shrink-0 gap-2 p-3 bg-surface-light dark:bg-surface-dark border-t border-white/10">
+<div class="flex gap-2 overflow-x-auto pb-1.5 -mx-3 px-3" style="scrollbar-width: none; -ms-overflow-style: none;">
+<div class="flex h-9 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-surface-muted-light dark:bg-surface-muted-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">🎉 Find parties tonight</p>
+</div>
+<div class="flex h-9 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-surface-muted-light dark:bg-surface-muted-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">🎶 Live music near me</p>
+</div>
+<div class="flex h-9 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-surface-muted-light dark:bg-surface-muted-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">🍹 Best cocktail bars</p>
+</div>
+<div class="flex h-9 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-surface-muted-light dark:bg-surface-muted-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">🗓️ My event tickets</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<input class="flex-1 h-12 px-4 rounded-lg bg-surface-muted-light dark:bg-surface-muted-dark text-text-light dark:text-text-dark placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark border-transparent focus:border-primary focus:ring-0" placeholder="Type your message..." type="text"/>
+<button class="flex size-12 shrink-0 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">send</span>
+</button>
+</div>
+</footer>
+</div>
+</body></html>

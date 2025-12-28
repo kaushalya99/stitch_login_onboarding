@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Host Mode - Add Party</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#d048ef",
+            "background-light": "#f8f6f8",
+            "background-dark": "#1e1022",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .toggle-checkbox:checked {
+      right: 0;
+      border-color: #d048ef;
+    }
+    .toggle-checkbox:checked + .toggle-label {
+      background-color: #d048ef;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm">
+<button class="flex size-10 shrink-0 items-center justify-center text-zinc-900 dark:text-white">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-zinc-900 dark:text-white">Add Party</h1>
+<div class="w-10 shrink-0"></div>
+</header>
+<!-- Form Content -->
+<main class="flex flex-1 flex-col gap-6 p-4 pb-28">
+<!-- Image Uploader -->
+<div class="flex flex-col items-center gap-4 rounded-xl border-2 border-dashed border-zinc-300 dark:border-primary/50 px-6 py-10">
+<span class="material-symbols-outlined text-4xl text-zinc-500 dark:text-primary/70">upload_file</span>
+<p class="text-zinc-700 dark:text-white text-base font-medium">Tap to upload cover image</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm">PNG, JPG, GIF up to 10MB</p>
+</div>
+<!-- Event Name -->
+<div class="flex flex-col">
+<label class="text-zinc-900 dark:text-white text-base font-medium leading-normal pb-2" for="event-name">Event Name</label>
+<div class="flex w-full items-stretch rounded-lg">
+<input class="form-input h-12 flex-1 resize-none rounded-lg border border-zinc-300 dark:border-primary/50 bg-zinc-100 dark:bg-black/20 p-3 text-zinc-900 dark:text-white placeholder:text-zinc-400 dark:placeholder:text-zinc-500 focus:border-primary focus:ring-primary" id="event-name" placeholder="Enter the name of your event" value=""/>
+</div>
+</div>
+<!-- Description -->
+<div class="flex flex-col">
+<div class="flex items-center justify-between pb-2">
+<label class="text-zinc-900 dark:text-white text-base font-medium leading-normal" for="description">Description</label>
+<button class="flex items-center gap-1.5 rounded-full bg-primary/20 px-3 py-1 text-sm font-bold text-primary">
+<span class="material-symbols-outlined text-base">auto_awesome</span>
+            Magic Write
+          </button>
+</div>
+<textarea class="form-input min-h-32 w-full resize-none rounded-lg border border-zinc-300 dark:border-primary/50 bg-zinc-100 dark:bg-black/20 p-3 text-zinc-900 dark:text-white placeholder:text-zinc-400 dark:placeholder:text-zinc-500 focus:border-primary focus:ring-primary" id="description" placeholder="Tell everyone about your event"></textarea>
+</div>
+<!-- Category -->
+<div class="flex flex-col">
+<label class="text-zinc-900 dark:text-white text-base font-medium leading-normal pb-2" for="category">Category</label>
+<select class="form-select h-12 w-full appearance-none rounded-lg border border-zinc-300 dark:border-primary/50 bg-zinc-100 dark:bg-black/20 p-3 text-zinc-900 dark:text-white focus:border-primary focus:ring-primary" id="category">
+<option>Select a category</option>
+<option>Club Night</option>
+<option>Beach Party</option>
+<option>Live Music</option>
+<option>Rave</option>
+</select>
+</div>
+<!-- Location -->
+<div class="flex flex-col gap-2">
+<p class="text-zinc-900 dark:text-white text-base font-medium leading-normal">Location</p>
+<div class="relative h-48 w-full overflow-hidden rounded-xl">
+<img class="h-full w-full object-cover" data-alt="Aerial map view of a coastal city" data-location="Colombo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBywjFs512HoF3JyEOiNaLa92yfaZg4cqbAw2HYfsMTItZhAViq26O4M6V9ksixvDGlysuaWb_9qk80USr7Q4OpL9tf1Vkjsa1XqYpyatYIuLq4wxywuAaZKuLHxLWn5KNeo4yr3s71ko4w873NuYwf_6mK15Ge1yoF5wsVkYzJqMKh2zg1WoMrnyGJO25KUUi1kMa82e16S61Cyr37xLMRrMc_WKCToNLPxxjeq4b7IYXE8n1oaPyorGsOSUX0CDdcJxxiMkrVs0s"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/30">
+<button class="flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold text-white">
+<span class="material-symbols-outlined text-lg">location_on</span>
+              Set Location
+            </button>
+</div>
+</div>
+</div>
+<!-- Pricing -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<p class="text-zinc-900 dark:text-white text-base font-medium">Entry Fee</p>
+<div class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" id="price-toggle" type="checkbox"/>
+<div class="h-7 w-12 rounded-full bg-zinc-300 dark:bg-black/30 after:absolute after:left-1 after:top-1 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition-all peer-checked:bg-primary peer-checked:after:translate-x-full"></div>
+<div class="ml-3 flex gap-2 text-sm font-medium text-zinc-500 dark:text-zinc-400">
+<span class="peer-checked:text-zinc-500 dark:peer-checked:text-zinc-400 text-zinc-900 dark:text-white">Free</span>
+<span>/</span>
+<span class="peer-checked:text-zinc-900 dark:peer-checked:text-white">Ticketed</span>
+</div>
+</div>
+</div>
+<div class="hidden" id="price-input-container">
+<label class="text-zinc-900 dark:text-white text-base font-medium leading-normal pb-2 sr-only" for="price">Price (LKR)</label>
+<div class="relative">
+<span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 text-zinc-500 dark:text-zinc-400">LKR</span>
+<input class="form-input h-12 w-full rounded-lg border border-zinc-300 dark:border-primary/50 bg-zinc-100 dark:bg-black/20 p-3 pl-12 text-zinc-900 dark:text-white placeholder:text-zinc-400 dark:placeholder:text-zinc-500 focus:border-primary focus:ring-primary" id="price" placeholder="0.00" type="number"/>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action Bar -->
+<footer class="fixed bottom-0 left-0 right-0 z-10 bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm">
+<button class="w-full h-12 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl bg-primary text-white text-base font-bold leading-normal tracking-wide shadow-lg shadow-primary/30">
+        Create Party
+      </button>
+</footer>
+</div>
+<script>
+    // Simple script to toggle the price input field
+    const priceToggle = document.getElementById('price-toggle');
+    const priceInputContainer = document.getElementById('price-input-container');
+    priceToggle.addEventListener('change', function() {
+      if (this.checked) {
+        priceInputContainer.style.display = 'block';
+      } else {
+        priceInputContainer.style.display = 'none';
+      }
+    });
+  </script>
+</body></html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat - List View</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#d048ef",
+              "background-light": "#f8f6f8",
+              "background-dark": "#1e1022",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #1e1022;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Background Pattern -->
+<div class="absolute inset-0 z-0 opacity-10" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAQXWsgAnoKPGhUmnOsMFHUo-osONarQ9WTJIYjGYXf8OHmMgGTVau5tJFveI69UstBN5kpfMrOelrdqwhfhj9Pu6Vk1rWUYNKpwBKijyG0e8ieebixjN6EvD4E55pPu6kda5stn2Cv0taL3PbdM4Zf7hLtyb8_ldufcyIX7w8z6c4a-M3Z3tICrXX7DLpgCcXLxgGjTbR202yii7YAhNZxxPoAyn0fS-MTG3xKEKfT4fdxv_TYkx-rZ9-zmBRaIw5Wi2qZWm5Cy_U');"></div>
+<div class="relative z-10 flex-1 flex flex-col">
+<!-- Top App Bar -->
+<div class="flex items-center bg-transparent p-4 pb-2 justify-between shrink-0">
+<div class="flex size-12 shrink-0 items-center" data-icon="Placeholder" data-size="24px" data-weight="regular">
+</div>
+<h1 class="text-white text-xl font-bold leading-tight">Chats</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal min-w-0 p-0">
+<span class="material-symbols-outlined text-primary text-3xl">edit_square</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-primary/70 flex border-none bg-white/5 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-white/5 focus:border-none h-full placeholder:text-gray-400 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search messages..." value=""/>
+</div>
+</label>
+</div>
+<!-- Chat List -->
+<div class="flex flex-col flex-1 pb-24">
+<!-- List Item 1: Group Chat with Unread -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-xl size-14" data-alt="vibrant photo of a concert crowd" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCTcQHPM5UKBo6ufI0nfJLgZo4Oppof0JHCa6HOdC-xOxzDy99xqZ_TzyrKK9smBp1NfSI6s4SuLy5KSy5uB6OOFKfPyoydp-HArwTroi5mKX09FDgq1nz77JGZM5Fq3NBpoJ4R_LTExroE0Ve1Cd-r1a0n_6q-uePRVZ1kAfcyG9o6DuzeYSdNjTjz6m_t7WyzFIZDjvTs3PsOJk_u71t2SroUv0AuSqw4-5v4NeQr7ZhKPJdwHg0ASjL9GOwTZ2APwx2cgJ5JkTE");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-white text-base font-medium leading-normal truncate">Colombo Ravers Crew</p>
+<p class="text-gray-400 text-sm font-normal leading-normal truncate">You: See you there!</p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end gap-1.5">
+<p class="text-gray-500 text-xs font-normal leading-normal">10:45 PM</p>
+<span class="flex items-center justify-center text-xs font-bold text-white bg-primary rounded-full size-5">2</span>
+</div>
+</div>
+<!-- List Item 2: DM with Online Status -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-14" data-alt="portrait of a female DJ smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDs_9bHgtANN0Hr0hon7eCWQKWMJ7y-yzKmXiTi4rbjsjgYTN5CpiPY4VllOIN-u8OsYFA3x5hvLRDA7JODMdQsLEhahUFOpAUR6KyrpEfJV4s3bp71Pzi0v1uCkV4hxH1MCIXL-jvUKzHpub2xqn3ouzD_RhYN8bhS5jd--KD16rNFY1_oKxSIotm0CZ5q4qrTl7rcF7zqiRtnP9ushzRGcrElUkZmsVzrsN5Wr7huV51pRWRVtojIs6GPzCYFzOuCPXVYK-IHBWA");'></div>
+<div class="absolute bottom-0 right-0 size-4 bg-primary rounded-full border-2 border-background-dark"></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-white text-base font-medium leading-normal truncate">DJ Anisha</p>
+<p class="text-gray-400 text-sm font-normal leading-normal truncate">Sounds good!</p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<p class="text-gray-500 text-xs font-normal leading-normal">10:32 PM</p>
+</div>
+</div>
+<!-- List Item 3: Older DM -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-14" data-alt="portrait of a young man in a city at night" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCOnhstxkvlOsWutG0fdTx40bh4lgCGcTO1FzQjXYkX75rktFTkRlyWpnqwJl4LTs0UzE-Ygx7TKmFK0peQPh9PuL_EYQ1KccMKohnYZ1o2gpMtd28n5FEa_O1WVguN29FGOlN8E4VH5zIUZq2jSvRTZjdwAi__bccod_a8kHjMmpZE0AvO_veW2UPmTmTkhRDymIxdR04SgnszSSbFXqTpFwfbLu3SvwCIV7RsNd6h1XcIlrG36QY7zmPH2KrOnRpLjkEzkQLOHWo");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-white text-base font-medium leading-normal truncate">Kasun</p>
+<p class="text-gray-400 text-sm font-normal leading-normal truncate">Are you going to the event on Friday?</p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<p class="text-gray-500 text-xs font-normal leading-normal">Yesterday</p>
+</div>
+</div>
+<!-- List Item 4: Group Chat -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-xl size-14" data-alt="neon sign for a music event" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDJ42waoK3GgcI8dhC6q2N5hVsXYd6azrDWyo_tJo5bdF7aterv8cSfMhvGezlkuhJweEYJdYPjjOs_IFDO8qB-LjQV1bNZrZWZFtawhD1yEJuzEd8rxu_ds_RkEsor342rhOmJ-Gy3z-Tc5j3dAMNf1DJ_ryMngHfuRoBHMl7kIFvE3TP_RyGWsKPwIoMj0OZM_JjWByvKIcVCtfliECNG6nu-sCXPO-f1xqUAqtv2JL5-ijnlLyAGSwP1P5R6j3y6IxTWV6GCvZA");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-white text-base font-medium leading-normal truncate">Friday Night Vibes</p>
+<p class="text-gray-400 text-sm font-normal leading-normal truncate">Amila: I'll be there around 10pm.</p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<p class="text-gray-500 text-xs font-normal leading-normal">8:15 PM</p>
+</div>
+</div>
+<!-- List Item 5: Muted DM -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-14" data-alt="portrait of a woman at a party" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCyNbDmpdTVYeFetz5xV5hPXm6PnS2g4B90d_GH3pzG-tujSrSYJ2jSDFy4k0TvwulV4qreg0j9KZtQbtBNjBUHOIodWBhppmgwiMwXBdvf6sNdlL54cLexGlIpvOGOavDDT0oSZi92BQ498HsVGg0viw8yNHBaKWbIb0qUgiiVj7tyVXnXcyfbkZQHRXvOFoEtPcHxkFe_zy_9ydaAoxPNqjMOCSXkpL1vlut5oCOeFVvNGsIZ5l16QuqKPoT7eT8IkRBoc0WEOYg");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-white text-base font-medium leading-normal truncate">Shenali</p>
+<p class="text-gray-400 text-sm font-normal leading-normal truncate">Check out this new track!</p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end gap-1.5">
+<p class="text-gray-500 text-xs font-normal leading-normal">Mon</p>
+<span class="material-symbols-outlined text-gray-500 text-lg">notifications_off</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 mx-auto max-w-md bg-background-dark/80 backdrop-blur-lg border-t border-white/10 z-20">
+<div class="flex justify-around items-center h-20">
+<a class="flex flex-col items-center gap-1 text-gray-400" href="#">
+<span class="material-symbols-outlined">celebration</span>
+<span class="text-xs">Events</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="text-xs">Map</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">forum</span>
+<span class="text-xs font-bold">Chats</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs">Profile</span>
+</a>
+</div>
+</div>
+</div>
+</body></html>

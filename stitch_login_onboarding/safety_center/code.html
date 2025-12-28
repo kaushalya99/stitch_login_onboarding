@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Safety Center</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#d048ef",
+              "background-light": "#f8f6f8",
+              "background-dark": "#111111", // Changed from #1e1022 to match request
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"}, // Adjusted for iOS feel
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-white/10">
+<div class="flex size-10 shrink-0 items-center justify-center text-white">
+<span class="material-symbols-outlined text-3xl">arrow_back_ios_new</span>
+</div>
+<h1 class="text-white text-lg font-semibold leading-tight tracking-[-0.015em] flex-1 text-center">Safety Center</h1>
+<div class="size-10 shrink-0"></div> <!-- Spacer -->
+</div>
+<main class="flex-1 px-4 pt-6 pb-8">
+<!-- Emergency Action Grid -->
+<div class="grid grid-cols-2 gap-4">
+<button class="flex flex-col items-center justify-center gap-2 rounded-xl border border-red-500/50 bg-red-500/20 p-6 text-center text-white aspect-square hover:bg-red-500/30 active:bg-red-500/40 transition-colors">
+<span class="material-symbols-outlined !text-5xl text-red-400">local_police</span>
+<span class="font-semibold text-lg">Police</span>
+<span class="text-xl font-bold tracking-wider">119</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 rounded-xl border border-red-500/50 bg-red-500/20 p-6 text-center text-white aspect-square hover:bg-red-500/30 active:bg-red-500/40 transition-colors">
+<span class="material-symbols-outlined !text-5xl text-red-400">emergency</span>
+<span class="font-semibold text-lg">Ambulance</span>
+<span class="text-xl font-bold tracking-wider">1990</span>
+</button>
+</div>
+<!-- Reporting Section -->
+<div class="mt-12">
+<h2 class="text-2xl font-bold text-white mb-4 px-2">Report an Issue</h2>
+<!-- Anonymous Toggle -->
+<div class="bg-white/10 rounded-lg p-4 flex items-center justify-between mb-4">
+<label class="font-medium text-white/90" for="anonymous-toggle">Report Anonymously</label>
+<div class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" id="anonymous-toggle" type="checkbox"/>
+<div class="h-7 w-12 rounded-full bg-gray-500 after:absolute after:top-1 after:left-1 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-focus:outline-none"></div>
+</div>
+</div>
+<!-- Reporting List -->
+<div class="flex flex-col gap-2">
+<a class="flex items-center justify-between rounded-lg bg-white/10 p-4 transition-colors hover:bg-white/20 active:bg-white/15" href="#">
+<span class="text-white/90 font-medium">Report Scam</span>
+<span class="material-symbols-outlined text-white/50">chevron_right</span>
+</a>
+<a class="flex items-center justify-between rounded-lg bg-white/10 p-4 transition-colors hover:bg-white/20 active:bg-white/15" href="#">
+<span class="text-white/90 font-medium">Report Harassment</span>
+<span class="material-symbols-outlined text-white/50">chevron_right</span>
+</a>
+</div>
+</div>
+</main>
+</div>
+</body></html>

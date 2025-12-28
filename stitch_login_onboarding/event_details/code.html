@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Event Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#d048ef",
+              "background-light": "#f8f6f8",
+              "background-dark": "#1e1022",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-20 flex items-center justify-between bg-background-dark/80 p-4 pb-2 backdrop-blur-sm">
+<div class="flex size-12 shrink-0 items-center text-white">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex h-12 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-transparent text-base font-bold leading-normal tracking-[0.015em] text-white">
+<span class="material-symbols-outlined text-2xl">ios_share</span>
+</button>
+</div>
+</div>
+<!-- Main Content -->
+<main class="relative z-10">
+<!-- Header Image -->
+<div class="@container px-4">
+<div class="w-full bg-cover bg-center bg-no-repeat flex flex-col justify-end overflow-hidden rounded-xl min-h-[280px] shadow-lg" data-alt="Vibrant futuristic event flyer for Electric Nightlife Gala" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBKapVWTpFQo0QC_t7pJykr6ev-Va7YPqb6zxKTfZBMHkTvny_n4csGCoz4PSpTsLkxELu_N86h6zvu7Zi6UMOjUmgP1z0hiMTzH0WX7j_ek1yyXNmbQsdGNoZqU-nFMp8dHASOrqSEm1xOEMgk9mAYZSOqGvXFKtGqke8WTH-JT-gewYczEhmf8OFDcbeJKiAq6cgAU5LIY0MnCRCAsDYikvaEV_KphUX2okP5gZDgECkdq-2b8NpWXuannkoG5hfwU69QYt7kPsE");'>
+</div>
+</div>
+<!-- Headline Text -->
+<h1 class="text-white tracking-tight text-[32px] font-bold leading-tight px-4 text-left pt-6 pb-2">Electric Nightlife Gala</h1>
+<!-- Host Info -->
+<div class="flex items-center gap-2 px-4 pb-6">
+<p class="text-gray-400 text-base font-normal leading-normal">Hosted by</p>
+<p class="text-primary text-base font-medium leading-normal">Aura Events LK</p>
+<span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1, 'wght' 700;">verified</span>
+</div>
+<!-- Info List -->
+<div class="flex flex-col gap-4 pb-8">
+<!-- Date & Time -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="flex shrink-0 size-12 items-center justify-center rounded-xl bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-2xl">calendar_month</span>
+</div>
+<p class="text-white text-base font-normal leading-normal flex-1">Saturday, 28 October • 10:00 PM onwards</p>
+</div>
+</div>
+<!-- Location -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="flex shrink-0 size-12 items-center justify-center rounded-xl bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-2xl">location_on</span>
+</div>
+<p class="text-white text-base font-normal leading-normal flex-1">Aura Club, Colombo 03</p>
+</div>
+</div>
+</div>
+<!-- Map Snippet -->
+<div class="px-4 pb-8">
+<div class="h-40 w-full rounded-xl bg-cover bg-center" data-alt="Map showing a pin for Aura Club in Colombo" data-location="Colombo, Sri Lanka" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCdVghkVSuFa14xUBebFBDPaTDXFoRvOf6Wkq10GgVvpjel0MrKt4SxkNyzhDGFFiq1TYv91VDOcrohDQPa3QWKIw7aE_OVpQNzWkkfQEzb8oqv6cyHxZDkqjxjhKJtwKN7gpYibXHzQESyOtEXga65oiXzLl2zMtVtG4vpOmWDlYYuTBWH9iawOqxzKSZ6WiwEBCRmYkceyM7hJFT8-4t9PbkS75GNp7LqYfUyDrpQtfXmq_FV7tivavli8E8d7vMdDbNBxkCgpHE');"></div>
+</div>
+<!-- Who's Going Section -->
+<div class="flex flex-col gap-4 pb-8">
+<div class="flex justify-between items-center px-4">
+<h2 class="text-xl font-bold text-white">Who's Going (24)</h2>
+<span class="text-primary font-medium">See all</span>
+</div>
+<div class="flex items-center gap-2 pl-4 overflow-x-auto pb-2 scrollbar-hide">
+<div class="w-12 h-12 rounded-full bg-cover bg-center shrink-0 border-2 border-background-dark" data-alt="Avatar of user attending event" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAQiDk4QLA3WqfF83JuuVZ3Aeou_n2fPz4cqi89cqv4C-ZUJELzEOPZ_6OtgCzao6Vtnn0sYziWCHn4BoPdccjG4lE_mTQjnHU7orCK5-2sP3CI9UgdJNnjAcSTiWvk7h7QhgqTKe4gJ6TxOYYqnE1yinV1lZT5DQXlnstvYHduIem-fntFBLDVRRoItGyhTgN1KAf8d5xB14PeTMbptSo4qKxxUwTz_cUusRM16u0iq00siEzmfsTPgHYP6HyNEOVfHRcWWLUEd8s');"></div>
+<div class="w-12 h-12 rounded-full bg-cover bg-center shrink-0 border-2 border-background-dark -ml-3" data-alt="Avatar of user attending event" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAo_autUcohd2Kr2zcpk6QHa_HjvkcH53hcEg7157U9vj7kwzCJiUPAncjeIMvYAzUP-N8bmmV_OT2-HvG5hTjVsDpAzvZUnB1Q-sTZYCjciFUtm591BsYri6uWMZBfT4GGohQumyllr14G3rFWLko4CN23nB4k0NAowGj6Yqk0ycxC7EJW15PAsVZkXulRSMLJ4yIU4Ez2YwVqRV_EwxBXFcEXONVsgPuJizyFvOlJKA771BqR-wjl2CC6m4K5wedNhVk0JDdmbbk');"></div>
+<div class="w-12 h-12 rounded-full bg-cover bg-center shrink-0 border-2 border-background-dark -ml-3" data-alt="Avatar of user attending event" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBMGvRWNxjS8Bx-3dKsA3LAg6AKSt8DWwmVo0HtAxZcvFrCYUBI27qUhuhulGL9X_f60WqkgwJQDIfpfuGpiZXamn-BwXJFLydqaYkDtIpsxkdSpt2hpqpZV2Unga9DlFhOgqHGfdUFg0Esy8Gs1f2FzrJik55nStyI7iOFgDX7XZ1JYniOltVikHzJcw-HRU72_ZeCrdwK-QzVYyp7Sg354uo8mQ_sb370-W3OvyotVQ_EW2aq_MyyPydGZo1d278-39V6wiPDjfo');"></div>
+<div class="w-12 h-12 rounded-full bg-cover bg-center shrink-0 border-2 border-background-dark -ml-3" data-alt="Avatar of user attending event" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJ4tnQQ2M-OTXwwHtsjSXqCuw5YRAINqxE3lEzfeKvwL1pxznMTBa3XnJIWzwV0VpknJXaDZGVSd_BMuWT0sjij2hfeeDEJHuHRlVetfF7t7Bo4iFvn7uCQ-xUKnLbm3oJNTxLHynoRa0oFQrF-gNH_pKvjxBwTZ5WGD_bzh_8tuTFtrArKduStVWJYTHSfYMots7bccmjr_pt4Zr85temeSZJoHZ6THpT6UaeOJis_m32SIoNhFbqErYchLlS5Wujp-XPMuH_r-M');"></div>
+<div class="w-12 h-12 rounded-full bg-cover bg-center shrink-0 border-2 border-background-dark -ml-3" data-alt="Avatar of user attending event" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB0jUFrYsVFielY9ZkNbCUogKGNl4oM7tAnRlgdpKlJtlD2NuU5B-8P1ujDwKFMXSqThW8IVM1SIdYjT5TKBoW24vs4iPu_HdQmay1aJWJCrayLcNNOzj71cHeWZnE2sY-qx7OzMX3pO7zrNluO5JyJ75bh8AZs1KEawhL5cs8Iop43xjCPfi8KNX29eIfETaP04ZQ7Q68CrSofLAiwVhEs9nGM5lE7Up8J_jDfYnh3vdbdx2iaT-SQeOTh9Hyb8fBTwhD0hGvXRkI');"></div>
+<div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/20 text-primary font-medium shrink-0 border-2 border-background-dark -ml-3">+19</div>
+</div>
+</div>
+<!-- About Section -->
+<div class="flex flex-col gap-3 px-4 pb-28">
+<h2 class="text-xl font-bold text-white">About this event</h2>
+<p class="text-gray-300 text-base leading-relaxed">
+                Prepare for an unforgettable night pulsating with electrifying beats and vibrant energy. The Electric Nightlife Gala brings together the best DJs from across the island for a sensory experience like no other.
+            </p>
+<a class="text-primary font-medium text-base" href="#">Read More</a>
+</div>
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-6 right-6 z-30">
+<button class="flex h-14 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full bg-primary px-6 text-base font-bold leading-normal text-white shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined text-2xl">confirmation_number</span>
+<span>Get Tickets</span>
+</button>
+</div>
+</div>
+</body></html>
